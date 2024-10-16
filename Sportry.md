@@ -1,5 +1,3 @@
-Sportry(스포트라이)
-SeongJuLee0206 edited this page 2 weeks ago · [33 revisions](https://github.com/SeongJuLee0206/2024-Graduation-Project-II/wiki/Sportry(%EC%8A%A4%ED%8F%AC%ED%8A%B8%EB%9D%BC%EC%9D%B4)/_history)
 ● 프로젝트 명
   - Sportry(스포트라이)
 
